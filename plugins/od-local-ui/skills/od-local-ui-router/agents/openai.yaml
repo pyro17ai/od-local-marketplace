@@ -1,0 +1,6 @@
+interface:
+  display_name: "OD Local UI"
+  short_description: "Сам подбирает шаблон, систему и UI skills."
+  default_prompt: "Спроектируй интерфейс и сам выбери набор OD LOCAL."
+policy:
+  allow_implicit_invocation: true
